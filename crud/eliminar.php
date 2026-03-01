@@ -1,0 +1,27 @@
+<?php
+require __DIR__ . '/includes/funciones.php';
+
+if (isset($_GET['id'])) {
+    eliminar_usuario($_GET['id']);
+    header("Location: index.php");
+    exit;
+}
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Eliminar Usuario</title>
+<link rel="stylesheet" href="build/css/styles.css">
+</head>
+<body>
+
+<nav>
+<a href="index.php">Inicio</a>
+</nav>
+
+<div class="container">
+</div>
+
+</body>
+</html>
